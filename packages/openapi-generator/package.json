@@ -25,7 +25,7 @@
   "dependencies": {
     "@repo/shared-types": "workspace:*",
     "chokidar": "^4.0.3",
-    "glob": "^11.1.0",
+    "glob": "^14.0.6",
     "rlog-js": "^1.6.1",
     "typescript": "^5.9.3",
     "yaml": "^2.8.3",
