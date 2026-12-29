@@ -122,7 +122,7 @@
     "swr": "^2.3.8",
     "text-version": "^2.0.1",
     "tiptap-extension-code-block-shiki": "^1.0.0",
-    "ua-parser-js": "^2.0.6",
+    "ua-parser-js": "^2.0.11",
     "unified": "^11.0.5",
     "web-push": "^3.6.7",
     "zod": "^4.1.5",
